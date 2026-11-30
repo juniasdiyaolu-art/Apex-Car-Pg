@@ -1,0 +1,19 @@
+{
+  "id": "/",
+  "name": "LocalDrop — Wireless Android to Windows Transfer",
+  "short_name": "LocalDrop",
+  "description": "Transfer videos, audio, images, and documents between Android and Windows over local Wi-Fi.",
+  "start_url": "/?device=phone",
+  "scope": "/",
+  "display": "standalone",
+  "background_color": "#090D16",
+  "theme_color": "#090D16",
+  "icons": [
+    {
+      "src": "/icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any"
+    }
+  ]
+}

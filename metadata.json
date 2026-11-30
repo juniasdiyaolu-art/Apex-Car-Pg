@@ -1,0 +1,8 @@
+{
+  "name": "LocalDrop",
+  "description": "Lightweight local Wi-Fi wireless file transfer between Android smartphones and Windows PCs without cables, Bluetooth, or cloud storage.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
